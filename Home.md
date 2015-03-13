@@ -12,3 +12,5 @@ You will potentially also need to provide query parameters as a list to `query_k
 query_kamu_api("term", query=list(limit=40))
 ``` 
 
+Next job is to deal with the response data. In case of `"term"` this is relatively straightforward as the response if a list of same length vectors, which can easily be transformed into a dataframe. Note however, that the response data structure can be a nested heterogeneous list in which case it's up to you to decide what to do with the data. Options include at least passing it on as-is list or then somehow parsing the list into a (potentially redundant) dataframe.
+
