@@ -1,1 +1,3 @@
-Welcome to the finpar wiki!
+## Wrapping a KaMu API endpoint
+
+
