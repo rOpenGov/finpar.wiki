@@ -6,4 +6,9 @@ Select a suitable endpoint from http://dev.kansanmuisti.fi/static/api_v1_doc/ind
 
 The documentation gives you the endpoint in the form `/api/v1/term/`. Part `/api/v1/` is already hard coded in `query_kamu_api()` so you only need to provide the string `"term"` to identify the endpoint.  
 
-You will potentially also need to provide query parameters as a list to `query_kamu_api()`. For example, by default the API will limit the response to 20 items, which is less than the total of 36 terms that the Finnish Parliament has had. You can check the the total count of items by opening the complete query URL in your browser, i.e. in case of `"term"` http://dev.kansanmuisti.fi/api/v1/term/ (browser plugins such as [JSONView] (https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en) for Chrome highly recommended).  
+You will potentially also need to provide query parameters as a list to `query_kamu_api()`. For example, by default the API will limit the response to 20 items, which is less than the total of 36 terms that the Finnish Parliament has had. You can check the the total count of items by opening the complete query URL in your browser, i.e. in case of `"term"` http://dev.kansanmuisti.fi/api/v1/term/ (browser plugins such as [JSONView] (https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en) for Chrome highly recommended). You can provide the query parameters as a list to `query_kamu_api()`, for example increasing the response limit:
+
+```
+query_kamu_api("term", query=list(limit=40))
+``` 
+
