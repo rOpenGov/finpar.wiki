@@ -1,6 +1,7 @@
 ## Wrapping a KaMu API endpoint
 
-There's a pretty good [documentation](http://dev.kansanmuisti.fi/static/api_v1_doc/index.htm) available for the KaMu API and wrapping each endpoint (resource) into a R function in `finpar` is relatively straightforward. Function [`query_kamu_api()`](https://github.com/rOpenGov/finpar/blob/master/R/kamu_api.R#L1) takes care of most of the boilerplate code and you're left with A) providing the necessary parameters and B) dealing with the response data. Here's a generic enough example of wrapping an endpoint.
+There's a pretty good [documentation](http://dev.kansanmuisti.fi/static/api_v1_doc/index.html) 
+available for the KaMu API and wrapping each endpoint (resource) into a R function in `finpar` is relatively straightforward. Function [`query_kamu_api()`](https://github.com/rOpenGov/finpar/blob/master/R/kamu_api.R#L1) takes care of most of the boilerplate code and you're left with A) providing the necessary parameters and B) dealing with the response data. Here's a generic enough example of wrapping an endpoint.
 
 Select a suitable endpoint from http://dev.kansanmuisti.fi/static/api_v1_doc/index.html. For demonstration we'll use [term](http://dev.kansanmuisti.fi/static/api_v1_doc/index.html#api-Term). Note that the wrapping for this endpoint is already implement in [term.R](https://github.com/rOpenGov/finpar/blob/master/R/term.R#L1).  
 
